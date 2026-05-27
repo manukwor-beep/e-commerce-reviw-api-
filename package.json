@@ -1,0 +1,9 @@
+{
+  "name": "ecommerce-review-api",
+  "version": "1.0.0",
+  "description": "Product review backend system",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
